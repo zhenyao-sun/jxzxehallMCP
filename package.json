@@ -1,0 +1,16 @@
+{
+  "name": "jxzxehall-mcp",
+  "version": "0.1.0-dev.0",
+  "private": true,
+  "description": "北京理工大学本硕博一体化教学系统的本地教师端 MCP 工具箱",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node src/main.js", "test": "node --test test/*.test.js" },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "playwright-core": "1.62.1",
+    "zod": "4.4.3"
+  },
+  "devDependencies": { "@modelcontextprotocol/client": "2.2.0" }
+}
