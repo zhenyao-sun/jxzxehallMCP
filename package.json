@@ -3,7 +3,7 @@
   "version": "0.1.0-dev.0",
   "private": true,
   "description": "北京理工大学本硕博一体化教学系统的本地教师端 MCP 工具箱",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "engines": { "node": ">=22" },
   "scripts": { "start": "node src/main.js", "test": "node --test test/*.test.js" },
